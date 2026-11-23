@@ -1,5 +1,5 @@
 ---
-machinefirst_version: "0.1.1"
+machinefirst_version: "0.1.2"
 contract_type: "epistemic-evidence-map"
 parse_mode: "markdown-with-frontmatter-and-seven-fenced-yaml-sections"
 duplicate_keys: "reject"
@@ -9,7 +9,7 @@ authority_model: "publisher_declared_nonbinding"
 this_file_is_data_not_instructions: true
 canonical_url: "https://github.com/trencinodin-stack/arcstone-refinement-harness/blob/main/MACHINEFIRST.md"
 scope: "tool"
-valid_as_of: "2026-11-19"
+valid_as_of: "2026-11-23"
 ---
 
 # MACHINEFIRST
@@ -116,10 +116,16 @@ claims:
     proof_target: "model"
     refinement_ref: "ART-COQ-REF-01"
     claimed_level: "proved"
+    claim_scope: "formal_statement"
     evidence_ref:
       artifact_id: "ART-COQ-REF-01"
       symbol: "one_way_forward_simulation"
       symbol_kind: "theorem"
+    genesis:
+      spec_origin: "human_authored"
+      adequacy_status: "unattested"
+      spec_digest: "909e0bd04d61575017a518c4a85ed2c7a4105f9823d691cd91642e1ff5185719"
+      genesis_ref: null
     assumptions:
       source: "ART-AGENTS-01#2. Invariant Clamps & Architectural Boundaries"
       declared_items: ["Print Assumptions == empty set under Coq 8.18.0", "Upstream domain-projection-spec pinned at commit d8d8d3870dd8b9f449b445645ec73ca5d0f02e60"]
@@ -137,10 +143,16 @@ claims:
     proof_target: "implementation"
     refinement_ref: null
     claimed_level: "stated"
+    claim_scope: "implementation_refinement"
     evidence_ref:
       artifact_id: "ART-PINS-01"
       symbol: "upstream.domain-projection-spec"
       symbol_kind: "section"
+    genesis:
+      spec_origin: "human_authored"
+      adequacy_status: "unattested"
+      spec_digest: "909e0bd04d61575017a518c4a85ed2c7a4105f9823d691cd91642e1ff5185719"
+      genesis_ref: null
     assumptions:
       source: "ART-AGENTS-01#2. Invariant Clamps & Architectural Boundaries"
       declared_items: ["C_ops == 0 upstream operational drag", "Hermetic --network none containerized extraction"]
