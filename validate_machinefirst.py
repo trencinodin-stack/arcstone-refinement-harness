@@ -2,6 +2,10 @@
 """
 MACHINEFIRST (v0.1.1 / v0.1.2) Strict Conformance & Genesis-Cap Validator
 (Zero-Dependency Python 3.9+ Standard Library Edition)
+
+Scope note: Validates Markdown/YAML manifest structure, digest formatting,
+internal ID/reference consistency, mirror byte parity, and genesis-cap rules
+only. It does NOT execute Coq/coqchk, Charon, Aeneas, or Rust/Cargo proofs.
 """
 from __future__ import annotations
 
@@ -1184,7 +1188,7 @@ def main() -> int:
     parser.add_argument(
         "--strict",
         action="store_true",
-        help="Enforce v0.1.2 strict genesis/evidence requirements and reject template placeholders.",
+        help="Enforce v0.1.2 strict genesis/evidence requirements and reject template placeholders (schema/manifest check only; does not re-run proofs).",
     )
     parser.add_argument(
         "--mirror-primary",
