@@ -216,7 +216,9 @@ quick_check:
     expected_exit_code: 1
     expected_reason: "target_invariant_violation"
     required_for_pass: true
-  does_not_check: ["live Coq 8.18.0 compilation of proofs/Refinement.v without running bash scripts/verify_coq.sh inside coqorg/coq:8.18.0"]
+  does_not_check:
+    - "live Coq 8.18.0 compilation or coqchk axiom checks of proofs/Refinement.v (run bash scripts/verify_coq.sh inside coqorg/coq:8.18.0)"
+    - "Charon/Aeneas extraction or Rust/Cargo test execution"
 ```
 
 ## 7. Known Gaps & Open Errata
