@@ -22,6 +22,7 @@ An external, content-addressed verification airlock decoupling upstream bare-met
 - /scripts/run_aeneas.sh: Functional Coq 8.18.0 translation of LLBC.
 - /proofs/Refinement.v: Machine-checked forward safety simulation proof (Print Assumptions == ∅).
 - /upstream/domain-projection-spec/: Pinned Phase 8 abstract reachability specification.
+- /validate_machinefirst.py: Static Markdown/YAML manifest, digest, cross-reference, and genesis-cap validator (--strict); does not re-execute Coq/Charon/Aeneas proofs or Rust/Cargo tests.
 
 ## Canonical Web & Edge Roots
 - Master Edge Root: https://paradigm.admissibilityscience.com

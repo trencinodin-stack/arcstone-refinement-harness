@@ -66,6 +66,11 @@ docker run --rm --network none --cap-drop ALL --read-only --tmpfs /tmp:rw arcsto
 - **One-Way Simulation:** Proves safety containment (every Rust admit satisfies Coq reachability), bypassing brittle bidirectional equivalence.
 - **Cryptographic Attestation:** Automated CI proof receipts are archived under `docs/attestations/REFINEMENT-AUDIT-2026-V1.json`.
 
+## Machine-First Manifest Validation Scope
+
+- `python3 validate_machinefirst.py --strict MACHINEFIRST.md` checks Markdown/YAML manifest structure, digest formatting, internal cross-references, and `v0.1.2` genesis-cap conformance only.
+- It **does not** re-execute Coq/Charon/Aeneas proofs, run `coqchk`, or execute Rust/Cargo test harnesses; treat `docs/attestations/REFINEMENT-AUDIT-2026-V1.json` and the hermetic CI/Docker pipeline as the separate proof-receipt surface.
+
 ## v3.11 Lineage & Authority Notes
 - **Tag Baseline:** `v0.1.0` (`5ca18abe733948aac8a1fcafc647a01485a4ba8d`) remains pinned; no re-tag.
 - **Upstream DOIs:** `10.5281/zenodo.24041851`, `10.5281/zenodo.24119501`, and `10.5281/zenodo.24093739` remain as recorded in `AGENTS.md` and `llms.txt`.
